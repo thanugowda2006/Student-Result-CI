@@ -3,11 +3,9 @@ pipeline {
     agent any
 
     stages {
-
         stage('Checkout') {
             steps {
-                git branch: 'main',
-                    url: 'https://github.com/thanugowda2006/Student-Result-CI.git'
+                echo 'Checking out project from GitHub'
             }
         }
 
@@ -32,11 +30,10 @@ pipeline {
 
     post {
         success {
-            echo 'SUCCESS: All unit tests passed!'
+            echo 'All unit tests passed successfully!'
         }
-
         failure {
-            echo 'FAILURE: Unit testing failed. Check the console output.'
+            echo 'Unit testing failed. Please fix the errors.'
         }
     }
 }
