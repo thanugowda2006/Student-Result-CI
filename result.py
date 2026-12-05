@@ -14,7 +14,6 @@ def calculate_result(marks):
         status = "Fail"
     else:
         status = "Pass"
-
     return {
         "total": total,
         "average": average,
