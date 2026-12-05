@@ -19,4 +19,4 @@ def calculate_result(marks):
         "total": total,
         "average": average,
         "status": status
-    }
+     }
